@@ -27,7 +27,7 @@ DEBUG = False
 
 ALLOWED_HOSTS = ["127.0.0.1", "localhost", "testserver", "148.253.209.181"]
 
-CSRF_TRUSTED_ORIGINS = ["http://148.253.209.181:8014"]
+CSRF_TRUSTED_ORIGINS = ["http://148.253.209.181:8004"]
 
 
 # Application definition
